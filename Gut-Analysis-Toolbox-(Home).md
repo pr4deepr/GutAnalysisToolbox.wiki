@@ -106,5 +106,3 @@ After all the installation and configuration, when you restart FIJI, you should 
 
 
 
-
-
