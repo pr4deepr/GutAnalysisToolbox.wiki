@@ -86,7 +86,39 @@ The merging or splitting of cells can affect the cell counts, so please make sur
 * Click OK. It will ask you to select the image as we selected the image already open box. Select the cropped image and click OK.
 * It will now cycle through the pixel sizes, resize the images and run segmentation on them. 
 * In the Log window, you will see the no of detected objects at each pixel size:
+
 ![seg_large](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/25_test_large.png)
 
 
+## Determining Probability and Overlap Threshold
 
+The other parameters that can be adjusted within GAT is the “Probability” and “Overlap Threshold” of the StarDist segmentation. 
+
+### Probability (Default: 0.5)
+Lowering this value will help in detecting low stained cells or dim areas. However, it can also pick up background or false positives. Increasing this value will reduce the number of detected cells and keep bright objects...
+
+### Overlap Threshold (Default: 0.3)
+Lowering this value will increase detection of overlapping cells, but it may start detecting more cells where there aren’t. It is recommended to lower this if the tissue isn’t stretched well and cells are on top of each other.  Increasing this will lower the number of overlapping cells detected. 
+
+The reality is that if the tissue is not stretched properly and you cannot differentiate between cells by eye, then it is unlikely that GAT will be able to detect cells accurately in a 2D image. This is particularly the case if the cells are overlapping heavily.
+
+
+***
+
+# Analysing number of neurons 
+
+Neurons can be detected in a field of view as long as the cells are stained with Hu, a pan neuronal marker that labels the cell soma. The workflow below will show you how to analyze the number of neurons. 
+
+Sample image used for example below: [GFAP/Hu](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/Sample%20Images/181107_ms_distal_colon_GFAP_Hu_40X.tif)
+
+* Select GAT -> Analyze Neurons (Hu only)
+
+![gat_neuron_tut_1](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/analysing_no_neurons/26_no_neurons_.png)
+
+* For this image, 
+  - Channel 1: GFAP
+  - Channel 3: Hu
+
+* As we are only interested in the number of neurons, we enter the channel number for Hu. If you do not know, enter NA into the field. You will have the option for entering it earlier, however, it is easier to prefill information as much as possible. 
+
+![gat_neuron_tut_1](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/analysing_no_neurons/27_no_neurons_.png)
