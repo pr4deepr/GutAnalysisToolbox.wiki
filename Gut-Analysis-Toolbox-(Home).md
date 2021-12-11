@@ -12,6 +12,10 @@ Click on the sidebar to navigate through the WIKI.
 
 You can also watch this as videos on youtube [here](https://www.youtube.com/playlist?list=PLmBt1Dumq60p4mIFT4j7TP_PVRjbO55Oi).
 
+
+***
+
+
 # Installation and configuration
 
 Download FIJI from this link: https://imagej.net/software/fiji/downloads  and unzip it on your computer. 
@@ -71,4 +75,36 @@ Download FIJI from this link: https://imagej.net/software/fiji/downloads  and un
 ![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/10_add_update_site.png)
 
 ![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/11_add_update_site.png)
+
+
+***
+
+# Installing model files
+
+* Download the model zip file from this link.
+
+* Once downloaded, unzip the file and you will find a folder “models” within the unzipped folder. 
+
+![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/12_model.png)
+
+* Move this “models” folder into your FIJI installation directory. In Windows and Mac it should be the FIJI.app folder. 
+
+![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/13_model.png)
+
+* If you already had a models folder in there and asks if you’d like to replace files in the destination directory. Click “Yes”.
+
+* The models folder contains the 3 files required for running GAT:
+  - Enteric neuron model: 2D_enteric_neuron_v4_1.zip
+  - Enteric neuron subtype model: 2D_enteric_neuron_subtype_v4_1.zip
+  - Ganglia model: 2D_enteric_ganglia_v2.bioimage.io.model
+
+
+
+After all the installation and configuration, when you restart FIJI, you should see the GAT menu appear on FIJI.
+
+![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/14_GAT_menu.png)
+
+
+
+
 
