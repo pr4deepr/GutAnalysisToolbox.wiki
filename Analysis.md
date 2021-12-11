@@ -1,6 +1,70 @@
 # Choosing parameters
 ## Determining pixel size
+It is recommended to test the GAT segmentation on representative images of neurons first before running the workflow. This is to ensure that the segmentation is accurate. The StarDist models are trained to detect neurons of a certain pixel size. 
+If you have a large image, you can crop it and test a small region. 
+
 ### Testing neuron segmentation
+* Ensure your images are calibrated. Open your images in FIJI and go to `Image` -> `Properties` on the FIJI menu. 
+
+![calibration](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/15_Gcalibration.png)
+
+It should state the pixel width and height in microns. If not, please enter this manually. GAT will only properly if this information is entered.
+
+* Go to `GAT` -> `Tools` -> `Test segmentation`
+
+![calibration](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/16_Test_seg.png)
+
+For this example, one of the [sample images](https://github.com/pr4deepr/GutAnalysisToolbox/tree/main/Sample%20Images) will be: 181107_ms_distal_colon_nNOS_GFAP_Hu_40X.tif
+
+Channel 3 is “Hu” labelling of the neuronal soma.
+* Click on `Browse`, navigate to the image and click OK. 
+
+_Tip_: If you already have an image open, you can tick the box `Image_already_open`.
+
+![test_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/17_Test_seg.png)
+
+* As we are testing pixel size, select `Use pixel size`.
+* As a start, its recommended to test 0.568 pixels/um as this was the pixel size of the images the stardist enteric neuron models were trained on. Enter the same value for minimum and maximum value to test only one pixel size. 
+* Keep the rest as shown in the image above. 
+* Click OK and it will open the image. As it’s a multichannel image, it will ask you to verify the channels so you can choose your channel of interest in the subsequent prompt.
+
+![test_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/18_Test_seg.png)
+
+* Moving the slider on the bottom will cycle through the 3 channels. Hu is in channel 3. 
+
+* Enter 3 in the next box and click OK.
+
+![test_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/19_Test_seg.png)
+
+It will now perform segmentation of the neurons using the settings entered above. As we are only testing one pixel size: 0.568 um/pixel, we will get one resulting image with ROIs overlaid on it. 
+
+![test_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/20_Test_seg.png)
+
+
+Keep in mind that this image has been resized and segmentation performed on this image to obtain the ROIs. Use this step to zoom into the image and verify the segmentation is working. If you’re not happy, you can test a range of values. 
+If you’d like to test a range of values, close all the images and rerun “Test Segmentation”.  In the dialog box, enter the minimum and max values. Here I’m testing 0.45, 0.5, 0.55, 0.6, 0.65, 0.7 and 0.75. For this, I’ve entered
+   - Minimum value: 0.45
+   - Maximum value: 0.75
+   - Increment step/s: 0.05 
+Click OK and enter channel 3 as above in the next prompt.
+
+* This will yield a series of images with different pixel sizes and the resulting segmentation overlaid. 
+
+![test_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/22_Test_seg.png)
+
+* The pixel size used will be in the image name. You can check the Log window to see the number of objects for each pixel size. It is recommended to test this on images you may have already counted or small regions manually analysed to verify the accuracy.
+
+
 ## Pixel size recommendations
+
+As a rule of thumb, 
+   - if using the default of 0.568 is not detecting smaller neurons and ROIs are being merged, reduce the pixel size. 
+   - if the default value is splitting cells, then increase the pixel size.
+
+For `adult mouse neurons`, > 4 weeks, if the tissue is stretched well, a value of `0.568` works well. If the tissue isn’t stretched well and the cells overlap, then reducing the pixel size to 0.5 or even 0.45 worked well. 
+For `adult human enteric neurons`, a pixel size of `0.9` works well. 
+
+The merging or splitting of cells can affect the cell counts, so please make sure you try the above on several images before settling on a value. Fig. 5A and 5B of the GAT paper illustrates the error in cell counts if inaccurate pixel sizes were chosen. 
+
 
 ## Testing segmentation on a large image
