@@ -69,4 +69,24 @@ For `adult human enteric neurons`, a pixel size of `0.9` works well.
 The merging or splitting of cells can affect the cell counts, so please make sure you try the above on several images before settling on a value. Fig. 5A and 5B of the GAT paper illustrates the error in cell counts if inaccurate pixel sizes were chosen. 
 
 
-## Testing segmentation on a large image
+## Testing segmentation on a tilescan/large image
+
+* Open a large tilescan image in FIJI. You can select `Tilescan_GAT_ms_distal_colon_MP_hu.tif` from the sample images. Select the rectangle tool and draw a rectangle around region you’d like to test the segmentation.
+
+![seg_large](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/23_test_large.png)
+
+* Right click outside the ROI, click duplicate followed by OK and you will get just that region as a separate image.
+* Go to `GAT` -> `Tools` -> `Test segmentation`. 
+* As the image is already open, tick `Image_already_open`.
+
+* Use the following settings:
+
+![seg_large](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/24_test_large.png)
+
+* Click OK. It will ask you to select the image as we selected the image already open box. Select the cropped image and click OK.
+* It will now cycle through the pixel sizes, resize the images and run segmentation on them. 
+* In the Log window, you will see the no of detected objects at each pixel size:
+![seg_large](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/25_test_large.png)
+
+
+
