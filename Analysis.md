@@ -1,6 +1,9 @@
 # Choosing parameters
+
+It is recommended to test the GAT segmentation on representative images of neurons first before running the workflow. This is to ensure that the segmentation is accurate.
+
 ## Determining pixel size
-It is recommended to test the GAT segmentation on representative images of neurons first before running the workflow. This is to ensure that the segmentation is accurate. The StarDist models are trained to detect neurons of a certain pixel size. 
+ The StarDist models are trained to detect neurons of a certain pixel size. 
 If you have a large image, you can crop it and test a small region. 
 
 ## Testing neuron segmentation
