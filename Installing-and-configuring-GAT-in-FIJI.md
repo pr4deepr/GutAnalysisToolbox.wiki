@@ -18,6 +18,7 @@ Download FIJI from this link: https://imagej.net/software/fiji/downloads  and un
 
 ![install_gat](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/4_tick_boxes.png)
  
+### Update sites
 * For installing GAT, tick on the following boxes:
   - BIG-EPFL
   - CSBDeep
