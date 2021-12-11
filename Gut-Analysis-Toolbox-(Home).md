@@ -7,3 +7,5 @@ Gut Analysis Toolbox enables semi-automated analysis of cells within the gastroi
 * ganglia (deepImageJ)
 
 The models have been trained using the easy to use notebooks from [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic). The training data including the notebooks will be made available soon. The models will also be deposited on the [BioImage Model Zoo](https://bioimage.io/#/).
+
+Click on the sidebar to navigate through the WIKI.
