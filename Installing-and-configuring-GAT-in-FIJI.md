@@ -1,3 +1,5 @@
+This guide will help you with setting up the GAT plugin within FIJI.
+
 Download FIJI from this link: https://imagej.net/software/fiji/downloads  and unzip it on your computer. 
 
 * To configure GAT, you will need to install a few plugins first
