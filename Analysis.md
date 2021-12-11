@@ -6,7 +6,6 @@ It is recommended to test the GAT segmentation on representative images of neuro
  The StarDist models are trained to detect neurons of a certain pixel size. 
 If you have a large image, you can crop it and test a small region. 
 
-## Testing neuron segmentation
 * Ensure your images are calibrated. Open your images in FIJI and go to `Image` -> `Properties` on the FIJI menu. 
 
 ![calibration](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/15_Gcalibration.png)
