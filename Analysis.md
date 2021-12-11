@@ -55,7 +55,7 @@ Click OK and enter channel 3 as above in the next prompt.
 * The pixel size used will be in the image name. You can check the Log window to see the number of objects for each pixel size. It is recommended to test this on images you may have already counted or small regions manually analysed to verify the accuracy.
 
 
-# Pixel size recommendations
+## Pixel size recommendations
 
 As a rule of thumb, 
    - if using the default of 0.568 is not detecting smaller neurons and ROIs are being merged, reduce the pixel size. 
