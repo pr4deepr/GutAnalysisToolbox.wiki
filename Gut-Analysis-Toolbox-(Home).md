@@ -1,4 +1,4 @@
-## Welcome to the wiki for **Gut Analysis Toolbox.**
+## Welcome 
 
 Gut Analysis Toolbox enables semi-automated analysis of cells within the gastrointestinal tract with an emphasis on the neurons and glia within the gut wall (enteric nervous system). It is predominantly a series of FIJI macros using [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. The deep learning models supplied with GAT enable automated segmentation of:
 
