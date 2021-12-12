@@ -1,4 +1,4 @@
-Gut Analysis Toolbox enables semi-automated analysis of cells within the gastrointestinal tract with an emphasis on the neurons and glia within the gut wall (enteric nervous system). It is a series of FIJI macros using [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. The deep learning models supplied with GAT enable automated segmentation of:
+Gut Analysis Toolbox enables semi-automated analysis of the neurons and glia within the gut wall (enteric nervous system). It is a series of FIJI macros using [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. The deep learning models supplied with GAT enable automated segmentation of:
 
 * enteric neuron soma (StarDist)
 * enteric neuronal subtypes (StarDist)
@@ -8,7 +8,13 @@ The models have been trained using the easy to use notebooks from [ZeroCostDL4Mi
 
 Click on the sidebar to navigate through the WIKI.
 
-You can also watch this as videos on youtube [here](https://www.youtube.com/playlist?list=PLmBt1Dumq60p4mIFT4j7TP_PVRjbO55Oi).
+You can also watch this as video tutorials on youtube by clicking on the image below.
+
+<a href="https://www.youtube.com/playlist?list=PLmBt1Dumq60p4mIFT4j7TP_PVRjbO55Oi
+" target="_blank"><img src="https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/youtube_playlist.png" 
+alt="GAT playlist" width="600" height="350" /></a>
+
+Over time, we will be introducing features such as multiplex registration and analysis, calcium imaging analysis and analysis of other cell types/image modalities related to gut research. Feel free to post an [Issue](https://github.com/pr4deepr/GutAnalysisToolbox/issues).
 
 
 ***
