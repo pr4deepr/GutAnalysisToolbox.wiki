@@ -155,7 +155,7 @@ DeepImageJ segmentation          |  Overlay of segmentation
 :-------------------------:|:-------------------------:
 ![](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/31_Cell_per_ganglia_.png)  |  ![](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/32_Cell_per_ganglia_.png)
 
-* You can now correct the ganglia outline using the brush tool. Click on the preview below to watch this video for instructions.
+* You can now correct the ganglia outline using the brush tool. Click on the image below to watch the instruction video.
 
 <div align="left">
   <a href="https://www.youtube.com/watch?v=Zv-_tT1kzFA"><img src="https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/video_preview.png" alt="Correct ganglia outline" width="600" height="300"></a>
