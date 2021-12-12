@@ -1,4 +1,3 @@
-# Guide
 
 It is recommended to test the GAT segmentation on representative images of neurons first before running the workflow. This is to ensure that the segmentation is accurate.
 
