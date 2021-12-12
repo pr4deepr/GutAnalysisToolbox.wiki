@@ -122,3 +122,17 @@ Sample image used for example below: [GFAP/Hu](https://github.com/pr4deepr/GutAn
 * As we are only interested in the number of neurons, we enter the channel number for Hu. If you do not know, enter NA into the field. You will have the option for entering it earlier, however, it is easier to prefill information as much as possible. 
 
 ![gat_neuron_tut_1](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/analysing_no_neurons/27_no_neurons_.png)
+
+* We will use the default pixel size, probability and overlap threshold values. Click OK when done.
+* GAT will open the image and run the segmentation after which you will get the prompt below.
+
+![gat_neuron_tut_1](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/analysing_no_neurons/28_no_neurons_.png)
+
+* You can use this step to add or delete ROIs from the ROI Manager as you please. Once you are done, click OK.
+* Once the analysis is complete, you will have a folder called “Analysis” within which there will be a subfolder with the name of the image you analysed. This will contain:
+ - Table with no. of neurons
+ - ROI Manager with neuron outlines
+ - Label image where each neuron is an individual colour.
+
+![gat_neuron_tut_1](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/analysing_no_neurons/29_no_neurons_.png)
+
