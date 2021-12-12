@@ -136,3 +136,29 @@ Sample image used for example below: [GFAP/Hu](https://github.com/pr4deepr/GutAn
 
 ![gat_neuron_tut_1](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/analysing_no_neurons/29_no_neurons_.png)
 
+# Segmenting ganglia
+
+In the above image, we had GFAP in channel 1 which can be used to detect the ganglia. This can be used to determine the no of ganglia and cells per ganglia. 
+
+* To do this, select `Analyse Neurons (Hu only`) and make sure you tick `Cell_counts_per_ganglia`. Choose `DeepImageJ `and enter the channel number for GFAP in the box. 
+
+_Tip_: It doesn’t have to be GFAP, it could be any channel that labels the neuron or glial fibres and/or soma. As long as you have a combination of Hu and a “ganglia” marker, you should be able to segment the ganglia. 
+
+![ganglia_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/30_Cell_per_ganglia_.png)
+
+* Click OK and follow the same procedure as neuronal segmentation. 
+* As we selected to count cells per ganglia, deepImageJ will be run to segment the ganglia based on colocalization of Hu and GFAP. 
+
+![ganglia_seg](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/30_Cell_per_ganglia_.png)
+
+DeepImageJ segmentation          |  Overlay of segmentation
+:-------------------------:|:-------------------------:
+![](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/31_Cell_per_ganglia_.png)  |  ![](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/32_Cell_per_ganglia_.png)
+
+* You can now correct the ganglia outline using the brush tool. Click on the preview below to watch this video for instructions.
+
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=Zv-_tT1kzFA"><img src="https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/Cell_per_ganglia/video_preview.png" alt="Correct ganglia outline" width="600" height="300"></a>
+</div>
+
+
