@@ -85,7 +85,7 @@ Download FIJI from this link: https://imagej.net/software/fiji/downloads  and un
 
 # Installing model files
 
-* Download the model zip file from this link.
+* Download the model zip file from this [link](https://wehieduau-my.sharepoint.com/:u:/g/personal/rajasekhar_p_wehi_edu_au/Ecg001ngdvhBgRaWxVakPecBF8d5Qb361PgXYFrcxp8Azw?download=1). 
 
 * Once downloaded, unzip the file and you will find a folder “models” within the unzipped folder. 
 
