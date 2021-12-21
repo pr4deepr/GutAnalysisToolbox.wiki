@@ -111,4 +111,8 @@ After all the installation and configuration, when you restart FIJI, you should 
 ![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/14_GAT_menu.png)
 
 
+**************
+For a Mac, you can open the FIJI folder by right clicking on the folder:
+
+![gat_mac_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/misc/mac_fiji.jpeg)
 
