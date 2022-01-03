@@ -8,7 +8,7 @@ The models have been trained using the easy to use notebooks from [ZeroCostDL4Mi
 
 Click on the sidebar to navigate through the WIKI.
 
-**Disclaimer: It is highly recommended to verify the output from the model and not to use it blindly. We have put a lot of effort into making sure the model works across a range of 2D images, but it is very likely that you may have to [tune parameters by testing on your images](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/1.-Choosing-the-right-parameters). In some cases, you may need to train a new model.**
+**Disclaimer: It is highly recommended to verify the output from the model and not to use it blindly. We have put a lot of effort into making sure the model works across a range of 2D images, but it is very likely that you may have to [tune parameters by testing on your images](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/1.-Choosing-the-right-parameters). In some cases, you may need to train a new model or can [contribute data](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/6.-Contributing-to-GAT#improving-the-segmentation-models) for training.**
 
 You can also watch this as video tutorials on youtube by clicking on the image below.
 
