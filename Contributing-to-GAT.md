@@ -1,12 +1,18 @@
 Any contributions are welcome! This can be feedback about the software, suggestions for new analysis workflows, or even contributions to the code. Importantly, you **do not** need to be a programmer to contribute to GAT, as the most valuable contributions from the end users who usually tend to be non-coders. 
 
 One of the main contributions we are after are manually annotated images for generating more robust models that can segment enteric neurons, neuronal subtypes, glial cells or any other cell type within the gut wall. 
+ 
 
 ***
 
 ## Improving the segmentation models
 
 The deep learning (DL) models on GAT have been trained on a wide variety of images so that it can work on commonly used markers (Hu, nNOS, Calbindin etc..) and modalities (widefield & confocal projections). However, these models are only as good as the images it has been trained on. It is **likely GAT may not work well on some of your images**, which means these would be perfect images for **training and improving** the GAT models. 
+
+The contributions can be for: 
+* neuronal soma - "Hu" labelling
+* neuronal subtypes such as nNOS, Calbindin, Calretinin etc.. from any species, or 
+* ganglia outlines using different combinations of a neuronal/glial marker and Hu.
 
 There are two ways you can contribute training data:
 * Create training data as you analyze
@@ -46,10 +52,6 @@ Will be updated..
 
 ***
 
-These contributions can be for: 
-* neuronal soma - "Hu" labelling
-* neuronal subtypes such as nNOS, Calbindin, Calretinin etc.. from any species, or 
-* ganglia outlines using different combinations of a neuronal/glial marker and Hu.
 
 **Whats in it for you?**: 
 * The new model will work on your images and reduce the analysis time for images acquired at your lab. You can focus more time on writing/experiments or fun things instead of manually counting cells!
