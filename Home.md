@@ -116,3 +116,17 @@ For a Mac, you can open the FIJI folder by right clicking on the folder:
 
 ![gat_mac_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/misc/mac_fiji.jpeg)
 
+*************
+# Updating GAT
+
+GAT will be updated with features every now and then especially if any bugs have been reported. Usually FIJI may let you know if there are any updates. If not, you can manually update this by going to Help -> Update
+
+![update_fiji](https://raw.githubusercontent.com/pr4deepr/GutAnalysisToolbox/main/wiki_images/1_install_plugin.png)
+
+If there are any updates, it will appear in the Updater window:
+
+![updates_available](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/updating/updates_available.png)
+
+Click Apply changes. The updates will be downloaded. Once its done, make sure you restart Fiji. The newest version of GAT should be available. 
+
+
