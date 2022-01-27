@@ -8,7 +8,15 @@ We will list some common issues we've come across
 
 ### Out of memory errors
 
-When running StarDist on really large images, it is possible that you may run out of RAM. You can check your Task Manager in Windows or [Activity monitor](https://support.apple.com/en-au/guide/activity-monitor/actmntr1004/mac) in Mac. If the usage is close to your total RAM, you may have to either:
+When running StarDist on really large images or if your computer has low RAM, it is possible that you may run out of memory. You can check your Task Manager in Windows or [Activity monitor](https://support.apple.com/en-au/guide/activity-monitor/actmntr1004/mac) in Mac. 
+
+For example, you may get an error printed on your console window:
+
+![memory error StarDist](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/errors/memory_error_stardist.png)
+
+Specifically you may see: `java.util.concurrent.ExecutionException: java.lang.OutOfMemoryError: Java heap space`
+
+This means you ran out of memory. If you keep getting this error and if GAT says no cells found even though there are, then you may have to either:
 
 * use a computer with more RAM (32 GB or higher, depends on image size)
 * use [QuPath for analysis](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/4.-QuPath-for-analysing-ENS) as it is more memory efficient. You could export the ROIs and use it within FIJI as well.
