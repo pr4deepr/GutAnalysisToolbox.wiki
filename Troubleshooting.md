@@ -1,5 +1,18 @@
 
-Every effort has been made to make sure the installation and configuration is seamless. However, as it any software there will always be some bugs or issues with configuration. We have tested GAT on Windows and Mac OS to make sure it works well, but feel free to post an [issue](https://github.com/pr4deepr/GutAnalysisToolbox/issues) here or on the [imagesc forum](https://forum.image.sc/). 
+Every effort has been made to make sure the installation and configuration is seamless. However, as it any software there will always be some bugs or issues with configuration. We have tested GAT on Windows and Mac OS to make sure it works well. 
+
+If you have any difficulties, suggestions or find any bugs, you can either:
+
+* Use [this link](https://forms.gle/oEpFMtQo29Dr9AQT7) to access a Google form for submitting issues or questions.
+
+OR
+
+* Create a post under [Issues](https://github.com/pr4deepr/GutAnalysisToolbox/issues) 
+
+OR
+
+* Post the problem on the [Imagesc forum](https://forum.image.sc/) and tag @pr4deepr
+
 
 Make sure you follow the [installation and configuration](https://github.com/pr4deepr/GutAnalysisToolbox/wiki#installation-and-configuration) first.
 
