@@ -1,4 +1,4 @@
-**Gut Analysis Toolbox** enables semi-automated analysis of the neurons and glia within the gut wall (enteric nervous system). It is a series of FIJI macros using [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. The deep learning models supplied with GAT enable automated segmentation of:
+**Gut Analysis Toolbox** enables semi-automated analysis of the neuronal and glial distribution within the gut wall (enteric nervous system). It uses a combination of `FIJI macros`,  [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. The deep learning models supplied with GAT enable automated segmentation of:
 
 * enteric neuron soma (StarDist)
 * enteric neuronal subtypes (StarDist)
@@ -87,26 +87,14 @@ Download FIJI from this link: https://imagej.net/software/fiji/downloads  and un
 
 # Installing model files
 
-* Download the model zip file from this [link](https://wehieduau-my.sharepoint.com/:u:/g/personal/rajasekhar_p_wehi_edu_au/Ecg001ngdvhBgRaWxVakPecBF8d5Qb361PgXYFrcxp8Azw?download=1). 
+In the newest version of GAT, the model files will be downloaded and installed automatically from the update site. If it is not working, please update ImageJ by going to `Help` -> `Update ImageJ`. Once updated, restart Fiji and try the GAT installation process again. 
 
-* Once downloaded, unzip the file and you will find a folder “models” within the unzipped folder. 
-
-![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/12_model.png)
-
-* Move this “models” folder into your FIJI installation directory. In Windows and Mac it should be the FIJI.app folder. 
-
-![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/13_model.png)
-
-* If you already had a models folder in there and asks if you’d like to replace files in the destination directory. Click “Yes”.
-
-* The models folder contains the 3 files required for running GAT:
+* The models for neuron and ganglia segmentation are within `Fiji.app/models` folder. They contains models for:
   - Enteric neuron model: 2D_enteric_neuron_v4_1.zip
   - Enteric neuron subtype model: 2D_enteric_neuron_subtype_v4_1.zip
   - Ganglia model: 2D_enteric_ganglia_v2.bioimage.io.model
 
-
-
-After all the installation and configuration, when you restart FIJI, you should see the GAT menu appear on FIJI.
+The download may take a while as the model files are a few megabytes. After all the installation and configuration, when you restart FIJI, you should see the GAT menu appear on FIJI.
 
 ![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/14_GAT_menu.png)
 
