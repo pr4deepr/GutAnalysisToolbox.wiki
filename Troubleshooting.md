@@ -1,22 +1,35 @@
 
-Every effort has been made to make sure the installation and configuration is seamless. However, as it any software there will always be some bugs or issues with configuration. We have tested GAT on Windows and Mac OS to make sure it works well. 
-
-If you have any difficulties, suggestions or find any bugs, you can either:
-
-* Use [this link](https://forms.gle/oEpFMtQo29Dr9AQT7) to access a Google form for submitting issues or questions.
-
-OR
-
-* Create a post under [Issues](https://github.com/pr4deepr/GutAnalysisToolbox/issues) 
-
-OR
-
-* Post the problem on the [Imagesc forum](https://forum.image.sc/) and tag @pr4deepr
-
+Every effort has been made to make sure the installation and configuration works across devices (Mac and Windows OS), however, there will always be some unforeseen bugs. 
 
 Make sure you follow the [installation and configuration](https://github.com/pr4deepr/GutAnalysisToolbox/wiki#installation-and-configuration) first.
 
-We will list some common issues we've come across
+Tips: 
+
+Please try the analysis on the sample images provided [here](https://github.com/pr4deepr/GutAnalysisToolbox/tree/main/Sample%20Images) to ensure you have installed GAT properly. 
+
+
+***
+
+## Common issues we've come across
+
+
+### Tensorflow errors
+
+If the images are not being segmented and you get the following or a similar output in the `Console`:
+
+> [WARNING] The JVM seems to have crashed when loading the TensorFlow JAR library: file:/Applications/Fiji.app/jars/libtensorflow-1.15.0.jar
+
+> [WARNING] Please run Edit > Options > TensorFlow and choose another version or delete the crash file to load the JAR library again.
+
+> [ERROR] Could not load TensorFlow. Check previous errors and warnings for details.
+
+> [WARNING] CSBDeep canceled.
+
+you may need to change the Tensorflow version on your Fiji installation. 
+
+Follow the instructions at the [CSBDeep website](https://github.com/CSBDeep/CSBDeep_website/wiki/CSBDeep-in-Fiji-%E2%80%93-Installation#install-tensorflow-gpu-native-libraries) and try a different Tensorflow version. Make sure it has CPU on the name. 
+
+To use Tensorflow GPU you need an NVIDIA graphics card and need to install [CUDA 10.1](https://developer.nvidia.com/cuda-toolkit-archive) and `[cuDNN>=7.5.1](https://developer.nvidia.com/rdp/cudnn-archive)`. 
 
 
 ### Out of memory errors
@@ -37,5 +50,19 @@ This means you ran out of memory. If you keep getting this error and if GAT says
 
 ### CLIJ errors
 
-CLIJ is a powerful and user-friendly GPU-acclerated image proceesing library. GAT uses CLIJ under the hood to speed up things and future development will use GAT extensively. If you get errors related to CLIJ, please have a look at this [webpage](https://clij.github.io/clij-docs/troubleshooting).
+CLIJ is a powerful and user-friendly GPU-accelerated image processing library. GAT uses CLIJ under the hood to speed up things and future development will use GAT extensively. If you get errors related to CLIJ, please have a look at this [webpage](https://clij.github.io/clij-docs/troubleshooting).
 Make sure you update your GPU drivers as well.
+
+
+
+If you have any difficulties which are not resolved above, suggestions, or find any bugs, you can use any of the following means of getting in touch:
+
+* Use [this link](https://forms.gle/oEpFMtQo29Dr9AQT7) to access a Google form for submitting issues or questions.
+
+OR
+
+* Create a post under [Issues](https://github.com/pr4deepr/GutAnalysisToolbox/issues) 
+
+OR
+
+* Post the problem on the [Imagesc forum](https://forum.image.sc/) and tag @pr4deepr
