@@ -54,6 +54,7 @@ CLIJ is a powerful and user-friendly GPU-accelerated image processing library. G
 Make sure you update your GPU drivers as well.
 
 
+## Support
 
 If you have any difficulties which are not resolved above, suggestions, or find any bugs, you can use any of the following means of getting in touch:
 
