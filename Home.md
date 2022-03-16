@@ -4,19 +4,19 @@
 * enteric neuronal subtypes (StarDist)
 * ganglia (deepImageJ)
 
-The models have been trained using the easy to use notebooks from [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic). The training data including the notebooks will be made available soon. The models will also be deposited on the [BioImage Model Zoo](https://bioimage.io/#/).
+The models have been trained using the easy-to-use notebooks from [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic). The training data including the notebooks are available here: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6096664.svg)](https://doi.org/10.5281/zenodo.6096664).
 
 Click on the sidebar to navigate through the WIKI.
 
-**Disclaimer: It is highly recommended to verify the output from the model and not to use it blindly. We have put a lot of effort into making sure the model works across a range of 2D images, but it is very likely that you may have to [tune parameters by testing on your images](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/1.-Choosing-the-right-parameters). In some cases, you may need to train a new model or can [contribute data](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/6.-Contributing-to-GAT#improving-the-segmentation-models) for training.**
+**Disclaimer: It is highly recommended to verify the output from the model and not to use it blindly. We have tried to make sure the model works across a range of 2D images, but it is very likely that you may have to [tune parameters by testing on your images](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/1.-Choosing-the-right-parameters). In some cases, you may need to train a new model or can [contribute data](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/6.-Contributing-to-GAT#improving-the-segmentation-models) for training.**
 
-You can also watch this as video tutorials on youtube by clicking on the image below.
+You can watch GAT instructions as video tutorials on youtube by clicking on the image below.
 
 <a href="https://www.youtube.com/playlist?list=PLmBt1Dumq60p4mIFT4j7TP_PVRjbO55Oi
 " target="_blank"><img src="https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/youtube_playlist.png" 
 alt="GAT playlist" width="600" height="350" /></a>
 
-Over time, we will be introducing features such as multiplex registration and analysis, calcium imaging analysis and analysis of other cell types/image modalities related to gut research. Feel free to post an [Issue](https://github.com/pr4deepr/GutAnalysisToolbox/issues).
+Over time, we will be introducing features such as multiplex registration and analysis, calcium imaging analysis & analysis of other cell types/image modalities related to gut research. Feel free to contact us or post a suggestion as an [Issue](https://github.com/pr4deepr/GutAnalysisToolbox/issues).
 
 
 ***
