@@ -116,3 +116,12 @@ If there are any updates, it will appear in the Updater window:
 ![updates_available](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/updating/updates_available.png)
 
 Click Apply changes. The updates will be downloaded. Once its done, make sure you restart Fiji. The newest version of GAT should be available. 
+************
+
+# Filetypes supported
+
+GAT is aimed at analysing 2D images. It expects maximum projection or 2D images of wholemounts, however if it detects a 3D image or Z-stack, it will prompt the user to perform a maximum projection. 
+
+GAT has been tested on `czi`, `lif`, `jpg`, PNG and tif files. Essentially, any file supported by Fiji or Bioformats.
+
+If the Z planes are out of focus and the final maximum projection is blurry, you can   use the extended depth of field projection option.
