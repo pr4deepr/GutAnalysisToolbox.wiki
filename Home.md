@@ -1,4 +1,15 @@
-**Gut Analysis Toolbox** enables semi-automated analysis of the neuronal and glial distribution within the gut wall (enteric nervous system). It uses a combination of `FIJI macros`,  [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. The deep learning models supplied with GAT enable automated segmentation of:
+**Gut Analysis Toolbox** enables semi-automated analysis of the neuronal and glial distribution within the gut wall (enteric nervous system). It uses a combination of `FIJI macros`, [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. 
+
+What you can do with GAT:
+* Semi-automated analysis of number of enteric neurons: Uses pan-neuronal marker Hu or anything with similar 
+ labelling
+* Normalise counts to the number of ganglia.
+* Count number of neuronal subtypes, such as ChAT, nNOS etc..
+* Spatial analysis using number of neighboring cells.
+* Calcium imaging analysis: Alignment of images and extraction of normalised traces
+
+
+The deep learning models supplied with GAT enable automated segmentation of:
 
 * enteric neuron soma (StarDist)
 * enteric neuronal subtypes (StarDist)
