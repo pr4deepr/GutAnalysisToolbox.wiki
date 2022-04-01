@@ -78,21 +78,11 @@ If you cannot find the update site for Gut Analysis Toolbox, you may have to ent
 
 ![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/11_add_update_site.png)
 
-
-***
-
-# Installing model files
-
-In the newest version of GAT, the model files will be downloaded and installed automatically from the update site. If it is not working, please update ImageJ by going to `Help` -> `Update ImageJ`. Once updated, restart Fiji. If you already installed GAT, untick GAT update site and try the GAT installation process again. 
-
-* The models for neuron and ganglia segmentation are within `Fiji.app/models` folder. They contains models for:
-  - Enteric neuron model: 2D_enteric_neuron_v4_1.zip
-  - Enteric neuron subtype model: 2D_enteric_neuron_subtype_v4_1.zip
-  - Ganglia model: 2D_enteric_ganglia_v2.bioimage.io.model
-
-The download may take a while as the model files are large. After all the installation and configuration, when you restart FIJI, you should see the GAT menu appear on FIJI.
+After all the installation and configuration, when you restart FIJI, you should see the GAT menu appear on FIJI.
 
 ![gat_model](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/14_GAT_menu.png)
+
+If you have any trouble with installing model files required for segmentation, check the [troubleshooting page](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/Troubleshooting#model-files-installation-error).
 
 
 **************
