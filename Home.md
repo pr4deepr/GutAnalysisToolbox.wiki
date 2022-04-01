@@ -60,26 +60,11 @@ Download FIJI from this link: https://imagej.net/software/fiji/downloads  and un
   - clij
   - clij2
   - DeepImageJ
+  - Gut Analysis Toolbox 
   - IJBP-Plugins (MorphoLibJ)
   - StarDist
 
-* You will also need to manually add the GAT update site. Click on “Add update site”
-
-![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/5_add_update_site.png)
-
-* A new row will appear with empty boxes under URL column. 
-
-![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/6_add_update_site.png)
-
-* Enter the following URL in the box: https://sites.imagej.net/GutAnalysisToolbox/
-
-![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/7_add_update_site.png)
-  
-* Double click on “New” which is under the “Name” column and enter “GAT”.
-
-![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/8_add_update_site.png)
-
-* Hit Enter and then click “Close”.
+If you cannot find the update site for Gut Analysis Toolbox, you may have to enter the details manually. 
 
 * All the dependencies and scripts from the update sites selected above will appear in the ImageJ Updater. 
 
@@ -136,3 +121,22 @@ GAT is aimed at analysing 2D images. It expects maximum projection or 2D images 
 GAT has been tested on `czi`, `lif`, `jpg`, PNG and tif files. Essentially, any file supported by Fiji or Bioformats.
 
 If the Z planes are out of focus and the final maximum projection is blurry, you can   use the extended depth of field projection option.
+
+************
+# Manual addition of GAT update site
+
+In cas you cannot find the Gut Analysis Toolbox update site, you can enter it manually. Click on “Add update site”
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/5_add_update_site.png)
+
+* A new row will appear with empty boxes under URL column. 
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/6_add_update_site.png)
+
+* Enter the following URL in the box: https://sites.imagej.net/GutAnalysisToolbox/
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/7_add_update_site.png)
+  
+* Double click on “New” which is under the “Name” column and enter “GAT”.
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/8_add_update_site.png)
