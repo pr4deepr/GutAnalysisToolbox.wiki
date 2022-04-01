@@ -53,6 +53,25 @@ This means you ran out of memory. If you keep getting this error and if GAT says
 CLIJ is a powerful and user-friendly GPU-accelerated image processing library. GAT uses CLIJ under the hood to speed up things and future development will use GAT extensively. If you get errors related to CLIJ, please have a look at this [webpage](https://clij.github.io/clij-docs/troubleshooting).
 Make sure you update your GPU drivers as well.
 
+************
+## Installation issue: Cannot find GAT update site
+
+In case you cannot find the Gut Analysis Toolbox update site, you can enter it manually. Click on “Add update site”
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/5_add_update_site.png)
+
+* A new row will appear with empty boxes under URL column. 
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/6_add_update_site.png)
+
+* Enter the following URL in the box: https://sites.imagej.net/GutAnalysisToolbox/
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/7_add_update_site.png)
+  
+* Double click on “New” which is under the “Name” column and enter “GAT”.
+
+![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/8_add_update_site.png)
+
 
 ## Support
 
