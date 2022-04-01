@@ -54,7 +54,9 @@ CLIJ is a powerful and user-friendly GPU-accelerated image processing library. G
 Make sure you update your GPU drivers as well.
 
 ************
-## Installation issue: Cannot find GAT update site
+## Installation issue: 
+
+### Cannot find GAT update site
 
 In case you cannot find the Gut Analysis Toolbox update site, you can enter it manually. Click on “Add update site”
 
@@ -71,6 +73,19 @@ In case you cannot find the Gut Analysis Toolbox update site, you can enter it m
 * Double click on “New” which is under the “Name” column and enter “GAT”.
 
 ![install_gat_update_site](https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/8_add_update_site.png)
+
+### Model files installation error
+
+In the newest version of GAT, the model files will be downloaded and installed automatically from the update site. If you have an older version and GAT cannot find model files for segmentation, you may have to try the following. 
+
+Please update ImageJ by going to `Help` -> `Update ImageJ`. Once updated, restart Fiji. If you already installed GAT, untick GAT update site and try the GAT installation process again. 
+
+* The models for neuron and ganglia segmentation are within `Fiji.app/models` folder. They contains models for:
+  - Enteric neuron model: 2D_enteric_neuron_v4_1.zip
+  - Enteric neuron subtype model: 2D_enteric_neuron_subtype_v4_1.zip
+  - Ganglia model: 2D_enteric_ganglia_v2.bioimage.io.model
+
+The download may take a while as the model files are large.
 
 
 ## Support
