@@ -31,6 +31,11 @@ Follow the instructions at the [CSBDeep website](https://github.com/CSBDeep/CSBD
 
 To use Tensorflow GPU you need an NVIDIA graphics card and need to install [CUDA 10.1](https://developer.nvidia.com/cuda-toolkit-archive) and `[cuDNN>=7.5.1](https://developer.nvidia.com/rdp/cudnn-archive)`. 
 
+### Apple Mac: M1 processor tensorflow problem
+ 
+There is a known issue using GAT on Mac OS with Apple M1 chips. There are tensorflow compatbility issues when running GAT models in Fiji StarDist. Unfortunately, we do not have a fix for this. It works fine on a Mac OS with Intel chips as far as we know.
+
+*************
 
 ### Out of memory errors
 
