@@ -1,5 +1,7 @@
 **Gut Analysis Toolbox** enables semi-automated analysis of the neuronal and glial distribution within the gut wall (enteric nervous system). It uses a combination of `FIJI macros`, [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. 
 
+For large 2D tilescans of gut wholemounts, its recommended to use [QuPath for ENS analysis](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/4.-QuPath-for-analysing-ENS). The StarDist model for neuron segmentation has been converted for use in QuPath.
+
 What you can do with GAT:
 * Semi-automated analysis of number of enteric neurons: Uses pan-neuronal marker Hu or anything with similar 
  labelling
