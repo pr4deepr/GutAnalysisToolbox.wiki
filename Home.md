@@ -25,7 +25,7 @@ Click on the sidebar to navigate through the WIKI.
 
 You can watch GAT instructions as video tutorials on youtube by clicking on the image below.
 
-<a href="https://www.youtube.com/playlist?list=PLmBt1Dumq60p4mIFT4j7TP_PVRjbO55Oi
+<a href="https://www.youtube.com/channel/UC03y9hDwDsVAhgeebyWpoew/playlists
 " target="_blank"><img src="https://github.com/pr4deepr/GutAnalysisToolbox/blob/main/wiki_images/youtube_playlist.png" 
 alt="GAT playlist" width="600" height="350" /></a>
 
