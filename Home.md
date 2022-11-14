@@ -65,6 +65,7 @@ Download FIJI from this link: https://imagej.net/software/fiji/downloads  and un
   - Gut Analysis Toolbox 
   - IJBP-Plugins (MorphoLibJ)
   - StarDist
+  - PTBIOP
 
 If you cannot find the update site for Gut Analysis Toolbox, you may have to enter the details [manually](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/Troubleshooting#installation-issue-cannot-find-gat-update-site). 
 
