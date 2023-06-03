@@ -1,3 +1,14 @@
+The DOCUMENTATION HAS MOVED TO THIS LOCATION:
+
+https://gut-analysis-toolbox.gitbook.io/docs/
+
+**All updates will happen at this link and the version BELOW _will no longer be maintained_..**
+
+
+
+-------------------------------------------------------
+
+
 **Gut Analysis Toolbox** enables semi-automated analysis of the neuronal and glial distribution within the gut wall (enteric nervous system). It uses a combination of `FIJI macros`, [StarDist](https://github.com/stardist/stardist) and [deepImageJ](https://deepimagej.github.io/deepimagej/) under the hood to do the heavy lifting with automated segmentation. 
 
 For large 2D tilescans of gut wholemounts, its recommended to use [QuPath for ENS analysis](https://github.com/pr4deepr/GutAnalysisToolbox/wiki/4.-QuPath-for-analysing-ENS). The StarDist model for neuron segmentation has been converted for use in QuPath.
